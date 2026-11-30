@@ -12,6 +12,23 @@ The hardest part was the shift between datasets. On a held-out post-mortem datas
 
 At Wärtsilä R&D, I co-developed a 3D residual U-Net for segmenting material inclusions in ultrasonic scans. I worked on synthetic training data and trained models on the LUMI supercomputer. I also built a BERT-based application for organizing engineering simulation reports.
 
+## TennisQuant · Evaluating win probabilities
+
+I built a Python and React research terminal for comparing tennis players across surfaces. With results dated only to the day, two matches played on Tuesday could leak information into each other. I took player ratings from the end of Monday for both, and wrote a regression test that changes Tuesday’s winners to prove that day’s estimates stay fixed.
+
+The original terminal covered **33,904 matches**. On 5,942 matches with paired closing odds in the 2025 development sample, calibrated XGBoost scored **0.6324 log loss** against **0.5898 for the market**. Lower is better. You can run the Elo replay and inspect the comparison yourself. [Explore TennisQuant](https://github.com/savonian/tennisquant-showcase) · [Read the one-page case study](https://github.com/savonian/tennisquant-showcase/blob/main/docs/TennisQuant-case-study.pdf)
+
+<details>
+<summary>See the terminal reconstruct Sinner vs. Alcaraz</summary>
+
+<img src="https://raw.githubusercontent.com/savonian/tennisquant-showcase/main/docs/images/historical-match.png" width="750" alt="The terminal reconstructs the 2025 Turin matchup, assigning Sinner a 65.9% win probability and showing the recorded result separately.">
+
+Historical reconstruction derived from filtered match data. [Valuebetennis, Tennis results and odds since 2021](https://www.valuebetennis.com/en/donnees.htm) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+</details>
+
+**TennisQuant Data.** I also built the collector’s result-validation rules. The runnable example catches two IDs that describe the same match at the same instant but name opposite winners. It preserves both claims for review before either can affect the ratings. [Run the data engineering example](https://github.com/savonian/tennisquant-data-showcase)
+
 ## Kentälle · A live system you can try
 
 I play competitive tennis. Finding a court in Uusimaa used to mean checking several club calendars. Kentälle brings **nine venues across three booking systems** into one search, with a direct handoff to each club.
