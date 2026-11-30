@@ -2,6 +2,15 @@
 
 I work on applied machine learning in Python and PyTorch, with a focus on 3D computer vision. I’m looking for AI/ML engineering roles where I can build models and evaluate how well they transfer to new data.
 
+## Selected software
+
+| Project | What you can inspect |
+| --- | --- |
+| [Kentälle](https://github.com/savonian/uusimaa-tennis) | A deployed tennis-court finder with adapters for three booking systems. |
+| [TennisQuant](https://github.com/savonian/tennisquant-showcase) | A runnable modelling showcase with date-safe Elo replay and a documented market comparison. |
+| [KARPAASI](https://github.com/savonian/karpaasi-showcase) | A native Android training log with on-strap recording, offline storage and an interactive synthetic workout. |
+| [TennisQuant Data](https://github.com/savonian/tennisquant-data-showcase) | A curated data-validation example that preserves conflicting match results for review. |
+
 ## Matching 3D scans across imaging modalities
 
 For my master’s thesis at Aalto University, I built a retrieval system that takes a CT or cone-beam CT scan and searches for the same patient in the other modality. I implemented the preprocessing, training, inference, and evaluation pipeline for Siamese networks with 3D encoders.
@@ -43,3 +52,7 @@ I built the TypeScript adapters for JSON and HTML calendars and deployed the Nex
 <img src="https://raw.githubusercontent.com/savonian/uusimaa-tennis/main/docs/images/finder-desktop.png" width="750" alt="Kentälle comparing available one-hour tennis courts at Grani Tennis and Rosegarden.">
 
 </details>
+
+## KARPAASI · An offline Android training log
+
+I wanted to record cycling with my phone and play tennis without carrying it onto the court. I defined those workflows and used AI coding assistance to build and test an Android app around the Polar H10. It journals live heart rate and RR intervals, imports workouts stored on the strap and shows exactly where a reading is missing. The public edition includes the recorder and a synthetic session you can explore without hardware. [Explore the implementation](https://github.com/savonian/karpaasi-showcase) · [Watch the 22-second Android demo](https://github.com/savonian/karpaasi-showcase/releases/download/v1.3.1/KARPAASI-demo.mp4)
